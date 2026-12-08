@@ -5,7 +5,7 @@ kramdown:
   input: GFM
   hard_wrap: false
 
-url: "https://HDLDD.github.io"
+url: "https://hdldd.github.io"
 baseurl: "/era-of-spiritual-self-consistency"
 
 description: >-
