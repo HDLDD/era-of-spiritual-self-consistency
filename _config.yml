@@ -1,0 +1,25 @@
+title: 精神终于可以自洽的时代 / The Era of Spiritual Self-Consistency
+theme: minima
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+url: "https://HDLDD.github.io"
+baseurl: "/era-of-spiritual-self-consistency"
+
+description: >-
+  一部关于匮乏求生史终结之后，人类精神如何获得自洽条件的文明论著。
+  A work of civilizational theory on what it takes for the human mind to
+  become self-consistent once the age of scarcity ends.
+
+header_pages:
+  - book-zh.md
+  - book-en.md
+
+show_downloads: false
+
+exclude:
+  - README.md
+  - LICENSE
+  - .gitignore
